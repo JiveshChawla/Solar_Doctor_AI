@@ -1,0 +1,30 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Node.js / React build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime uploaded/annotated images (keep folder tracked via .gitkeep)
+uploads/*
+!uploads/.gitkeep
+database/*
+!database/.gitkeep
+
+# Environment & IDE files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
